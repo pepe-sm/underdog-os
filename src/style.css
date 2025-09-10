@@ -1,0 +1,110 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000;
+  color: #00ff00;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.2em;
+  padding: 20px;
+  overflow: hidden;
+}
+
+/* ASCII Logo */
+#ascii-logo {
+  color: #ff0055;
+  text-shadow: 0 0 5px #ff0055, 0 0 10px #ff0055;
+  margin-bottom: 20px;
+  animation: flicker 2s infinite;
+}
+
+/* Terminal Output */
+#terminal-output {
+  white-space: pre-wrap;
+  line-height: 1.5;
+  animation: typeGlow 1s ease-in-out infinite alternate;
+}
+
+/* Flicker Animation */
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+}
+
+/* Glow Pulse */
+@keyframes typeGlow {
+  from { text-shadow: 0 0 5px #00ff00; }
+  to { text-shadow: 0 0 20px #00ff00; }
+}
+
+/* Desktop Placeholder */
+#desktop {
+  background-color: #111;
+  color: #fff;
+  padding: 40px;
+  height: 100vh;
+}
+
+.window {
+  position: absolute;
+  top: 100px;
+  left: 100px;
+  width: 300px;
+  background-color: #222;
+  border: 2px solid #00ff00;
+  box-shadow: 0 0 10px #00ff00;
+  color: #fff;
+  z-index: 10;
+  cursor: move;
+}
+
+.window-header {
+  background-color: #111;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  border-bottom: 1px solid #00ff00;
+}
+
+.window-header button {
+  background: none;
+  border: none;
+  color: #ff0055;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.window-body {
+  padding: 10px;
+  font-size: 0.9em;
+}
+
+.terminal-body {
+  background-color: #000;
+  color: #00ff00;
+  font-family: 'Courier New', monospace;
+  height: 200px;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+#terminal-display {
+  white-space: pre-wrap;
+}
+
+.prompt {
+  color: #00ff00;
+}
+
+.cursor {
+  animation: blink 1s step-start infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Underdog OS</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <div id="boot-screen">
+    <pre id="ascii-logo">
+      ___  _   _ ____  ____  ____  ____ 
+     / __)( )_( (  _ \(  _ \(  _ \( ___)
+    \__ \ ) _ ( )___/ )___/ )___/ )__) 
+    (___/(_) (_(__)  (__)  (__)  (____)
+    </pre>
+    <div id="terminal-output"></div>
+  </div>
+
+  <div id="desktop" style="display: none;">
+    <h1>Welcome to Underdog OS</h1>
+    
+  <div class="window" id="terminal-window">
+  <div class="window-header">
+    <span>terminal.app</span>
+    <button onclick="closeWindow('terminal-window')">X</button>
+  </div>
+  <div class="window-body terminal-body">
+    <div id="terminal-display">
+      <span class="prompt">underdog@os:~$</span> <span id="typed-command"></span><span class="cursor">█</span>
+    </div>
+  </div>
+  </div>
+
+  </div>
+
+  <div class="window" id="failures-window">
+  <div class="window-header">
+    <span>failures.exe</span>
+    <button onclick="closeWindow('failures-window')">X</button>
+  </div>
+  <div class="window-body">
+    <p>“Failure is not the opposite of success — it’s the fuel.”</p>
+    <ul>
+      <li>🔥 Dropped a project? Learned what *not* to do.</li>
+      <li>💀 Missed a deadline? You now respect time like a ninja.</li>
+      <li>🧠 Burned out? You know your limits — and how to break them smart.</li>
+    </ul>
+  </div>
+</div>
+
+</body>
+</html>
